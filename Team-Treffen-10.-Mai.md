@@ -1,0 +1,6 @@
+- Mehr Wert auf Design oder auf Funktionalität? —> Funktionalität
+- draft: neue Userstory; approved: von Tom bestätigt, aber hat evtl. noch dependencies; ready-to-code: kann los programmiert werden
+- nur Darstellung oder auch Funktionalität?
+- Wie viel neue Funktionalität ist Ziel des Projektes?
+- Eine US = ein Issue oder eine US besteht aus mehren Tasks = ein Issue (low-level Issues)
+- Verbindung unser Projekt Squot, Teil davon? Separat entwickelt? Continous Integration zu Alen SWTlern?
