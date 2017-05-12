@@ -8,15 +8,68 @@ Ideas:
 **Acceptance criteria:**
   * all commits globally, sorted by date
   * author (whole name), date, commit hash, abbreviated commitmessage
+
 **Estimated Time of Work:** 40
 
-## Newest Commit showed ##
+## 2. Newest Commit showed 
 Dependeny: #1
+
 Ideas:
   * tags
   * invest time in research for tags
 **Acceptance criteria:** 
   * visualize the head of the branch
   * visualize the tags 
+
 **Estimated Time of Work:** 13
 
+## 8. Visualize difference between remote & local 
+Dependency: #4
+
+Ideas: 
+  * dotted lines
+  * arrows up/down
+**Acceptance criteria:**
+  * show number of commits ahead/behind the remote
+  * visualization
+
+**Estimated Time of Work:** 20
+
+## 10. Filtering
+**Acceptance criteria:**
+  * jump to commits
+  * shortcut to previous and next commits (UI)
+  * filter commit messages
+
+**Estimated Time of Work:** 60
+
+## 3. Advanced Search
+Dependency: #10
+
+Ideas: 
+  * Filter criteria cannot be combined
+  * only valid hexcode
+  * github syntax as bases 
+  * regex detection
+**Acceptance criteria:**
+  * filter commit hashes: on typing the commit should appear (only hashes?)
+  * author, person
+  * keywords can be used
+  * user gets directions about usage
+
+**Estimated Time of Work:** 60
+
+## 7. Show difference between selected commit and ancestor
+
+## 5. Color Blind Mode
+
+## 6. Visualize signed commits
+Ideas: 
+  * visualize or verfiy?
+
+## 4. Morph capable of visualizing a branch graph view
+**Acceptance criteria:**
+  * several colors on "branching"
+  * points have bobbles
+
+**Estimated Time of Work:** ???
