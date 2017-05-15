@@ -15,6 +15,7 @@ Ideas:
 
 ## 2. Newest Commit showed 
 Dependeny: #1
+
 **Prio 2**
 
 Ideas:
@@ -28,6 +29,7 @@ Ideas:
 
 ## 8. Visualize difference between remote & local 
 Dependency: #4
+
 **Prio 3**
 
 Ideas: 
@@ -40,6 +42,7 @@ Ideas:
 **Estimated Time of Work:** 20
 
 ## 10. Filtering
+
 **Prio 4**
 
 **Acceptance criteria:**
@@ -51,6 +54,7 @@ Ideas:
 
 ## 3. Advanced Search
 Dependency: #10
+
 **Prio 5**
 
 Ideas: 
