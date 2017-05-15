@@ -1,5 +1,7 @@
 ### User Stories
 ## 1. Chronological List Of Commits
+**Prio 1**
+
 Ideas: 
   * Text fields
   * git fetch
@@ -13,6 +15,7 @@ Ideas:
 
 ## 2. Newest Commit showed 
 Dependeny: #1
+**Prio 2**
 
 Ideas:
   * tags
@@ -25,6 +28,7 @@ Ideas:
 
 ## 8. Visualize difference between remote & local 
 Dependency: #4
+**Prio 3**
 
 Ideas: 
   * dotted lines
@@ -36,6 +40,8 @@ Ideas:
 **Estimated Time of Work:** 20
 
 ## 10. Filtering
+**Prio 4**
+
 **Acceptance criteria:**
   * jump to commits
   * shortcut to previous and next commits (UI)
@@ -45,6 +51,7 @@ Ideas:
 
 ## 3. Advanced Search
 Dependency: #10
+**Prio 5**
 
 Ideas: 
   * Filter criteria cannot be combined
