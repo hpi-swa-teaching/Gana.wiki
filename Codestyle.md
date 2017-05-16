@@ -1,0 +1,3 @@
+* Dot at the End of **everything** but **not** at end of return
+* MagicNumbers on Class side
+* Name Prameters or Variables in Blocks like this: aPosition, aLuminary, aMass,...
