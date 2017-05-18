@@ -24,7 +24,7 @@
 - Kompatibilität vertagt
 - super setup von TestRepository-Class
 - US 2 und fertig + filtering
-- BaselineOfBootstrap: https://github.com/HPI-SWA-Lab/BP2016H1
+- BaselineOfBootstrap: https://github.com/HPI-SWA-Lab/BP2016H1 (https://github.com/HPI-SWA-Lab/BP2016H1/blob/eaf70de8c61b30bcadbab12fcfad14a40a6f18fb/packages/BaselineOfBootstrap.package/BaselineOfBootstrap.class/instance/baseline..st)
 - alles mit Git ist Backend, Squit
 - MorphicUI-Testframework
 - SUnitToolBuilder
