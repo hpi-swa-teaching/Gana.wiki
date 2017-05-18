@@ -9,6 +9,7 @@
 - US mit Fragen
 - GUI Testing?
 
+----------------------
 
 - repo mitgeben
 - messages abbreviaten zum User Stories
