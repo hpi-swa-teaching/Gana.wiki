@@ -21,6 +21,7 @@ Dependeny: #1
 Ideas:
   * tags
   * invest time in research for tags
+
 **Acceptance criteria:** 
   * visualize the head of the branch
   * visualize the tags 
@@ -35,6 +36,7 @@ Dependency: #4
 Ideas: 
   * dotted lines
   * arrows up/down
+
 **Acceptance criteria:**
   * show number of commits ahead/behind the remote
   * visualization
