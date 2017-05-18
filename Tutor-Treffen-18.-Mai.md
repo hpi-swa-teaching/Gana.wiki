@@ -1,0 +1,30 @@
+- Pluggable: Wie funktioniert das?
+- Screencast?
+- BaselineOfGANA
+    - Dependency auf Squot definieren
+- Unterschied Git- und SquitRepository und was davon sollen wir davon benutzen 
+- Wie funktioniert das mit local vs remote historians?
+- wie stabil sind die interfaces?
+- Graph und Commits gleich connected
+- US mit Fragen
+- GUI Testing?
+
+
+- repo mitgeben
+- messages abbreviaten zum User Stories
+    - bis zum ersten newline oder 80
+- withWhitespacesTrimmed (Leerzeichen/-zeilen löschen)
+- lieber mehr vom hash als von der message
+- buildWith, pluggableWindowSpec
+- Graph und Commit gleichzeitig, ob beides gehighlited ist, ist egal
+- Signed commits, erstmal nur visualisieren
+- Graph view mit morphic bauen (siehe Benchmark Runner)
+- TreeWidget erlaubt Icon zu machen, Graph aus vielen einzelnen Icons zusammenbauen, und dann cachen
+- Kompatibilität vertagt
+- super setup von TestRepository-Class
+- US 2 und fertig + filtering
+- BaselineOfBootstrap: https://github.com/HPI-SWA-Lab/BP2016H1
+- alles mit Git ist Backend, Squit
+- MorphicUI-Testframework
+- SUnitToolBuilder
+- HPI-SWA-Teaching/Morphic-Testing-Framework
