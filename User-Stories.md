@@ -1,5 +1,5 @@
 ### User Stories
-## 1. Chronological List Of Commits
+## [DONE] 1. Chronological List Of Commits
 **Prio 1**
 
 Ideas: 
