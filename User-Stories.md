@@ -97,6 +97,11 @@ Ideas:
   * visualize or verfiy?
 
 ## 4. Morph capable of visualizing a branch graph view
+
+**As a** user <br/>
+**I want to** see the development of a repository regarding branches and merges in a graph <br/>
+**in order to** see the connections between branches. <br/>
+
 **Acceptance criteria:**
   * several colors on "branching"
   * points have bobbles
