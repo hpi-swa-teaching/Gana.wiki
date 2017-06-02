@@ -84,6 +84,10 @@ Ideas:
 
 ## 5. Color Blind Mode
 
+**As a** partial/complete color blind user <br/>
+**I want to** be able to see the beauty of the colourful graph <br/>
+**in order to** be equitable. <br/>
+
 ## 6. Visualize signed commits
 Ideas: 
   * visualize or verfiy?
