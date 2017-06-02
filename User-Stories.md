@@ -2,6 +2,10 @@
 ## [DONE] 1. Chronological List Of Commits
 **Prio 1**
 
+**As a** developer <br/>
+**I want to** have a chronologically ordered list of commits <br/>
+**in order to** create an overview and have a starting point for visualizing the commits later on. <br/>
+
 Ideas: 
   * Text fields
   * git fetch
@@ -71,6 +75,10 @@ Dependency: #10
 
 **Prio 5**
 
+**As a** user <br/>
+**I want to** be able to search in an advanced way <br/>
+**in order to** easily find what I am looking for. <br/>
+
 Ideas: 
   * Filter criteria cannot be combined
   * only valid hexcode
@@ -86,6 +94,10 @@ Ideas:
 
 ## 7. Show difference between selected commit and ancestor
 
+**As a**  <br/>
+**I want to**  <br/>
+**in order to**  <br/>
+
 ## 5. Color Blind Mode
 
 **As a** partial/complete color blind user <br/>
@@ -93,6 +105,11 @@ Ideas:
 **in order to** be equitable. <br/>
 
 ## 6. Visualize signed commits
+
+**As a** user <br/>
+**I want to** have a label or tag in front of a signed commit <br/>
+**in order to** know and be able to check which commits are signed. </br>
+
 Ideas: 
   * visualize or verfiy?
 
