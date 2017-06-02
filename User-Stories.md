@@ -37,6 +37,10 @@ Dependency: #4
 
 **Prio 3**
 
+**As a** developer <br/>
+**I want to** see the difference between local and remote branches <br/>
+**in order to** make the right decisions regarding pulling, pushing, rebasing etc. <br/>
+
 Ideas: 
   * dotted lines
   * arrows up/down
