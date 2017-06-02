@@ -18,6 +18,10 @@ Dependeny: #1
 
 **Prio 2**
 
+**As a** user
+**I want to** see the newest commits of all branches highlighted in the graph view
+**in order** to get an overview of the current state of all branches.
+
 Ideas:
   * tags
   * invest time in research for tags
