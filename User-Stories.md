@@ -20,7 +20,7 @@ Dependeny: #1
 
 **As a** user <br />
 **I want to** see the newest commits of all branches highlighted in the graph view <br />
-**in order** to get an overview of the current state of all branches. <br />
+**in order to** get an overview of the current state of all branches. <br />
 
 Ideas:
   * tags
@@ -50,6 +50,10 @@ Ideas:
 ## 10. Filtering
 
 **Prio 4**
+
+**As a** user <br />
+**I want to** be able to filter the view based on keywords which occur in commit messages, commits (source code)... <br />
+**in order to** find changes faster. <br />
 
 **Acceptance criteria:**
   * jump to commits
