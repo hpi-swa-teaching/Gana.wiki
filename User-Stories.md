@@ -18,9 +18,9 @@ Dependeny: #1
 
 **Prio 2**
 
-**As a** user 
-**I want to** see the newest commits of all branches highlighted in the graph view 
-**in order** to get an overview of the current state of all branches.
+**As a** user <br />
+**I want to** see the newest commits of all branches highlighted in the graph view <br />
+**in order** to get an overview of the current state of all branches. <br />
 
 Ideas:
   * tags
