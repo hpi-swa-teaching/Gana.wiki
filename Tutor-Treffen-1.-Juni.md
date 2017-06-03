@@ -1,0 +1,3 @@
+ - Items der Liste IndentingListItems raussuchen, colorToUse abfragen und die sollte bei ersten Commits gleich orange sein und alle anderen anders
+- findByLabel commit hash reingeben, commit bekommen wäre perfekt
+- Search: Buchstabe eingegeben, springt die Liste? Richtige Commits ausgewählt?
