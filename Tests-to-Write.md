@@ -9,4 +9,5 @@
 
 
 * Does ```GanaBrowser openAsMorph``` work?
+* Download a realllly big repo!
 * Testing Graph-View branch before merging
