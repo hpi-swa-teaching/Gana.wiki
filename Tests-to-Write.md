@@ -5,3 +5,5 @@
 * hash abreviated
 * all commits in List?
 * graph view tests
+
+* Does ```GanaBrowser openAsMorph``` work?
