@@ -8,4 +8,4 @@
 
 
 * Does ```GanaBrowser openAsMorph``` work?
-* Testing Graph-View branch before merging?
+* Testing Graph-View branch before merging
