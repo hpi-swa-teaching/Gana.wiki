@@ -1,7 +1,7 @@
 * datum sortiert
 * abbreviated message refactor
 * color refactor
-* searchTerm how working?
+* searching
 * hash abreviated
 * all commits in List?
-* Does ```GanaBrowser openAsMorph``` work?
+* graph view tests
