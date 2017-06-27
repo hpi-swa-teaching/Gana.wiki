@@ -1,7 +1,7 @@
 * datum sortiert
 * abbreviated message refactor ✔
 * color (of Head) refactor 
-* hash abreviated
+* hash abreviated ✔
 * all commits in List?
 * graph view tests
 
