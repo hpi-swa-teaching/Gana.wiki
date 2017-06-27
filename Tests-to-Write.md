@@ -1,5 +1,5 @@
 * datum sortiert
-* abbreviated message refactor
+* abbreviated message refactor (U+2713)
 * color (of Head) refactor 
 * hash abreviated
 * all commits in List?
