@@ -1,4 +1,5 @@
-* datum sortiert
+* nach datum sortiert
+* korrektes datum ✔
 * abbreviated message refactor ✔
 * color (of Head) refactor 
 * hash abreviated ✔
