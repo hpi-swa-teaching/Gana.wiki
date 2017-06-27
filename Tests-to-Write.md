@@ -4,7 +4,7 @@
 * color (of Head) refactor ✔ 
 * hash abreviated ✔
 * all commits in List?
-   + small mock repo
+   + small mock repo ✔
    + big, really big repo
 * graph view tests
 
