@@ -1,0 +1,14 @@
+- neues Spec anlegen, die von dieser Spec erbt und dann Überscheiben und diese +2 entfernt
+- IndentingListItemMorph
+    - minHeight
+- Farbe des ältesten Commits bei Merge [?]
+- Bubbles und lines haben colors oder vielleicht auch nur bubbles
+- Explore commit?
+- zwei Branches nebeneinander nicht die gleiche Farbe
+    - erstmal keine größeren Tests, aber für TDD
+- 15 Farben für 15 Branches, danach wieder die Gleichen
+- Generator?
+- material design
+    - hexcodes
+    - https://material.io/guidelines/style/color.html#color-color-palette 
+- Branchtip gleiche Farbe wie Branch
