@@ -1,0 +1,10 @@
+- Intro
+- Architektur - **Freya**
+    - Dynamischer Ablauf
+- Team+Retro - **Bjarne**
+- User Story (Go Big) - **Freya**
+- Collective Code Ownership - **Lari**
+    - nur unsere persönlichen Erfahrungen, nicht so viel Sachliches
+- TDD - **Juli**
+- Probleme+Conclusion - **Sebastian**
+- Workflow - **Bjarne**
