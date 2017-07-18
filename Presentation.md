@@ -15,3 +15,4 @@
 - Einleitung: Folie 3 und 4 mergen und stark überarbeiten, evt. auch mit 5-7
 - CCO: Folie 33 und 25 nicht sehr teampersönlich
 - zu viele Folien
+- "Non-functional Requirements" braucht noch viel Liebe
